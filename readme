@@ -1,0 +1,29 @@
+# Currency Converter (Java)
+
+A simple console-based **Currency Converter** application built in Java.
+This program allows users to convert between major currencies using predefined exchange rates.
+The menu runs inside a loop, allowing multiple conversions until the user chooses to exit.
+
+---
+
+## 📌 Features
+
+* Convert **USD → EUR, GBP, INR**
+* Convert **EUR, GBP, INR → USD**
+* Menu-driven console interface
+* Runs continuously in a loop
+* Easy to modify and expand
+* Beginner-friendly Java project
+
+---
+
+## 🛠️ Technologies Used
+
+* **Java (JDK 17 or above recommended)**
+* **Scanner class** for user input
+* Basic control structures (`switch`, `loop`)
+
+---
+
+
+
